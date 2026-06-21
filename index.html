@@ -1,0 +1,284 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!--
+        THIS IS MY FIRST WEBPAGE FOR INS205 ASSESSMENT
+        I HOPE I DID EVERYTHING RIGHT, LOL
+    -->
+    <title>Marvelous Joseph - INS205 Assessment</title>
+
+    <style>
+        /* ============================================================
+           ALL STYLES ARE HERE, NO EXTERNAL CSS FRAMEWORKS USED
+           I WROTE EVERYTHING MYSELF, WITH A LITTLE HELP FROM GOOGLE
+           ============================================================ */
+
+        /* global reset, because i heard its good practice */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;   /* makes sizing easier, i think */
+        }
+
+        /* body style – i like a clean background */
+        body {
+            font-family: Arial, Helvetica, sans-serif; /* fallback fonts */
+            background-color: #f9f9fc;
+            color: #1e1e2a;
+            line-height: 1.6;
+            padding: 30px 20px;
+        }
+
+        /* main container, to keep everything centered and not too wide */
+        .container {
+            max-width: 900px;
+            margin: 0 auto;            /* centers the whole thing */
+            background-color: #ffffff;
+            padding: 35px 45px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.08);
+        }
+
+        /* ---------- TASK 1: HEADING ---------- */
+        /* i want the main heading to be centerd and look important */
+        h1 {
+            text-align: center;          /* this makes it centered */
+            font-size: 2.4em;
+            color: #1f3a5f;              /* dark blue, looks proffessional */
+            margin-bottom: 15px;
+            padding-bottom: 10px;
+            border-bottom: 3px solid #3a86ff;  /* visual distinction */
+            letter-spacing: 1px;
+            font-weight: 700;
+            /* i also added a text-shadow for extra flair */
+            text-shadow: 1px 1px 2px rgba(0,0,0,0.05);
+        }
+
+        /* subheadings style */
+        h2 {
+            color: #2b4b7a;
+            margin-top: 30px;
+            margin-bottom: 12px;
+            border-left: 5px solid #3a86ff;
+            padding-left: 15px;
+            font-weight: 600;
+        }
+
+        /* section spacing */
+        section {
+            margin-bottom: 35px;
+        }
+
+        /* style for paragraphs inside sections */
+        p {
+            margin-bottom: 10px;
+        }
+
+        /* ---------- TASK 2: BUTTON (mailto) ---------- */
+        /* this is the send email button, i want it to stand out */
+        .btn-send {
+            display: inline-block;
+            background-color: #3a86ff;    /* default colour, but script will override it */
+            color: #fff;
+            padding: 14px 32px;
+            font-size: 1.1em;
+            font-weight: bold;
+            text-decoration: none;
+            border-radius: 50px;          /* fully rounded edges */
+            border: none;
+            cursor: pointer;
+            transition: background-color 0.3s ease, transform 0.1s ease;
+            box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+            /* adding a hover effect, because buttons should react */
+        }
+
+        .btn-send:hover {
+            background-color: #1a5fc7;    /* darker shade on hover */
+            transform: scale(1.02);
+        }
+
+        /* i also want to style the button container for spacing */
+        .contact-container {
+            margin: 20px 0;
+        }
+
+        /* small extra style for list items (hobbies) */
+        ul {
+            margin-left: 25px;
+            margin-bottom: 12px;
+        }
+        li {
+            margin-bottom: 4px;
+        }
+
+        /* a subtle footer note */
+        .footer-note {
+            margin-top: 40px;
+            font-size: 0.9em;
+            color: #6b6b7a;
+            text-align: center;
+            border-top: 1px solid #e0e0e8;
+            padding-top: 18px;
+        }
+
+        /* making the page responsive on small screens */
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+            h1 {
+                font-size: 1.8em;
+            }
+            .btn-send {
+                padding: 12px 24px;
+                font-size: 1em;
+            }
+        }
+    </style>
+</head>
+
+<body>
+    <div class="container">
+        <!-- ============================================================
+             TASK 1: HEADING – CENTERED AND STYLED
+             ============================================================ -->
+        <header>
+            <h1>✨ Marvelous Joseph – INS205 Assessment ✨</h1>
+            <!-- I added emojis to make it look more lively, hope that's okay -->
+        </header>
+
+        <!-- ============================================================
+             TASK 2: INTRODUCTION SECTION
+             ============================================================ -->
+        <section id="introduction">
+            <h2>👤 About Me</h2>
+            <p>
+                <strong>Full Name:</strong> Marvelous Joseph <br>
+                <strong>Department:</strong> Computer Science <br>
+                <strong>Matriculation Number:</strong> UJ/2024/NS/0858 <br>
+                <strong>Level:</strong> 200 Level <br>
+            </p>
+
+            <p>
+                <strong>Hobbies & Interests:</strong> I enjoy <em>vidoe editing</em>, coding, and content creation. 
+                I love making YouTube videos and editing them with Kdenlive (the Adobe suit is not available on Linux so..). I also spend a lot of time building small projects and learning new technologies.
+            </p>
+
+            <p>
+                <strong>Favourite Coding Project:</strong> I built a <strong>full fledge telegam bot</strong> that automates group messages and handles user commands. 
+                It was a lot of fun and taught me about APIs and asynchronous programming.
+            </p>
+
+            <p>
+                <strong>Quotes I find deep:</strong> 
+                <br> 
+                <span style="font-style: italic; color: #3a3a5a;">“To confuse your enemies, you have to confuse yourself first.”</span> 
+                <br> 
+                <span style="font-style: italic; color: #3a3a5a;">“Death alone gives life meaning.”</span> 
+                <br>
+                E deep if you think am
+            </p>
+
+            <!-- extra detail: a fun fact -->
+            <p><strong>Not so Fun Fact:</strong> The US Nuclear weapon launch code is 00000000 </p>
+        </section>
+
+        <!-- ============================================================
+             TASK 2: ABOUT THE PAGE (COURSE INFO)
+             ============================================================ -->
+        <section id="about-page">
+            <h2>📖 About This Page</h2>
+            <p>
+                This static web page is my submission for the <strong>INS205 – Introduction to Web Development</strong> assessment. 
+                The goal is to demonstrate my understanding of basic HTML5 structure, CSS styling, and a little bit of JavaScript (provided by the lecturer). 
+                We were asked to create a simple personal page with sections about ourselves, a working contact button, and to host it on GitHub.
+            </p>
+            <p>
+                I chose a clean, minimal design with a blue accent colour because I think it looks professional yet friendly. 
+                The page is fully responsive and should work on both desktop and mobile devices (at least I hope so).
+            </p>
+            <!-- i added a small note about the deadline to remind myself -->
+            <p style="background-color: #f0f4ff; padding: 8px 12px; border-radius: 6px;">
+                <strong>📅 Deadline:</strong> Monday 22-06-2026, 11:00 AM. I better submit before then!
+            </p>
+        </section>
+
+        <!-- ============================================================
+             TASK 2: CONTACT SECTION WITH MAILTO BUTTON
+             ============================================================ -->
+        <section id="contact">
+            <h2>📧 Contact Me</h2>
+            <p>
+                If you have any questions or just want to say hi, feel free to paste me an email. 
+                I'm usually quick to reply (if i have sub).
+            </p>
+            <div class="contact-container">
+                <!--
+                    IMPORTANT: the button has id="send-btn" so the script can find it and change its colour.
+                    The mailto: link uses my university email address – it should work in all modern browsers.
+                -->
+                <a href="mailto:2024ns0858@unijos.edu.ng" class="btn-send" id="send-btn">✉️ Send Email</a>
+            </div>
+            <p style="font-size: 0.9em; color: #5a5a6e;">
+                <em>Clicking the button will open your default email client with my address already filled in.</em>
+            </p>
+        </section>
+
+        <!-- ============================================================
+             TASK 4: GITHUB REFERENCE (in comments)
+             ============================================================ -->
+        <!-- 
+            I've uploaded this page to my GitHub repository:
+            https://github.com/TheGuy619/ins205-assessment
+            You can check it out there as well.
+        -->
+
+        <!--
+            ============================================================
+            TASK 3: THE SCRIPT – PROVIDED BY LECTURER, ONLY MATRIC CHANGED
+            ============================================================
+        -->
+        <script>
+            /* -------------------------------------------------------
+               Matric-number → button colour
+               ------------------------------------------------------- */
+            const matric = "UJ/2024/NS/0858"; 
+
+            function hashString(str) {
+                let hash = 0;
+                for (let i = 0; i < str.length; i++) {
+                    hash = (hash * 31 + str.charCodeAt(i)) >>> 0;
+                }
+                return hash;
+            }
+
+            // Normalise input
+            const normalised = matric.trim().toUpperCase();
+
+            // Map the hash to a hue value between 0 and 359 degrees
+            const hue = hashString(normalised) % 360;
+
+            // Build an HSL colour: fixed saturation & lightness, varying hue
+            const buttonColour = `hsl(${hue}, 65%, 45%)`;
+
+            // Apply the colour to the Send Email button
+            document.getElementById("send-btn").style.background = buttonColour;
+
+            // I added this little console log to check if the script ran – just for my own debugging
+            console.log("Button colour set to:", buttonColour);
+        </script>
+
+        <!--
+            ============================================================
+            FOOTER (not required but adds a nice finish)
+            ============================================================
+        -->
+        <div class="footer-note">
+            &copy; 2026 Marvelous Joseph &bull; INS205 Assessment &bull; Built with heavy eyes bruh. this is 1am in the name of Jesus
+        </div>
+
+    </div> <!-- end container -->
+</body>
+</html>
